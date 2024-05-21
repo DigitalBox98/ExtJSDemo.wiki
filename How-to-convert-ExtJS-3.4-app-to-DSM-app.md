@@ -16,4 +16,4 @@
 | Ext.grid.GridPanel | SYNO.ux.GridPanel | ||
 | Ext.form.FormPanel | SYNO.ux.FormPanel | ||
 | Ext.Window | SYNO.SDS.ModalWindow | ||
-| Ext.Msg.alert('Title', 'Message') | this.getMsgBox().alert('Title', 'Message'); | SYNO.SDS.BaseWindow |
+| Ext.Msg.alert('Title', 'Message') | this.getMsgBox().alert('Title', 'Message'); | this = SYNO.SDS.BaseWindow |
