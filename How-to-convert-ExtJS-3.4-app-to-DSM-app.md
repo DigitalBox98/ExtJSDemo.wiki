@@ -12,7 +12,7 @@
 # From ExtJS 3.4 to DSM 
 
 | ExtJS | DSM |
-|----------|:-------------:|
+|----------|-------------|
 | Ext.grid.GridPanel | SYNO.ux.GridPanel |
 | Ext.form.FormPanel | SYNO.ux.FormPanel |
 | Ext.Window | SYNO.SDS.ModalWindow |
