@@ -5,7 +5,7 @@
 - Test it locally in browser until OK
 - Convert it to DSM by introducing SYNO.SDS.AppInstance and SYNO.SDS.AppWindow (check ExtJSDemo for DSM as a reference)
 - Convert classes from ExtJS to DSM in the .js file (see below table)
-- Package the DSM app to spk 
+- Package the DSM app to spk (you can use spksrc)
 - Deploy and test it on your NAS 
 
 
